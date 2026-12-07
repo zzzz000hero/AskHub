@@ -3,53 +3,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/normalize.css">
+    <title>AskHub — Вопросы и ответы</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="css/reseter.css">
     <link rel="stylesheet" href="css/style.css">
-    <title>AskHub</title>
 </head>
-<body>
-    <header>
+<body class="home-page">
+    <header class="site-header">
         <div class="brand">
-            <img src="images/logo.svg" alt="Логотип AskHub"
-                width= "48"
-                height= "48">
+            <img src="images/logo.svg" alt="Логотип AskHub" width="48" height="48">
             <h1>AskHub</h1>
         </div>
-        <nav>
-            <a href="index.html">Главная</a>
+        <nav class="navigation" aria-label="Основная навигация">
+            <a href="index.html" aria-current="page">Главная</a>
             <a href="form.html">Регистрация</a>
         </nav>
     </header>
-    <main>
-        <section>
-            <h2>Категории</h2>
-            <ol>
-                <li>Программирование</li>
-                <li>Математика</li>
-                <li>Технологии</li>
-            </ol>
-        </section>
-        <section>
+
+    <section class="banner">
+        <h2>Добро пожаловать в AskHub!</h2>
+        <p>Задавай вопросы, делись знаниями, находи ответы.</p>
+    </section>
+
+    <aside class="sidebar">
+        <h2>Категории</h2>
+        <ul class="categories">
+            <li><a href="#questions">Все вопросы</a></li>
+            <li><a href="#html">HTML</a></li>
+            <li><a href="#css">CSS</a></li>
+            <li><a href="#javascript">JavaScript</a></li>
+            <li><a href="#git">Git</a></li>
+        </ul>
+    </aside>
+
+    <main class="content">
+        <section id="questions">
             <h2>Популярные вопросы</h2>
-            <article class="questions">
-                <h3>Что такое HTML?</h3>
-                <p>HTML — язык разметки веб-страниц</p>
-                <p><span class="rating">+15 баллов</span></p>
-            </article>
-        </section>
-        <section class = "questions">
-            <h3>Что такое CSS?</h3>
-            <p>CSS — язык оформления веб-страниц.</p>
-            <p>Оценка вопроса: <span class="rating">+10</span> баллов</p>
-        </section>
-        <section class="questions">
-            <h3>Что такое GIT?</h3>
-            <p>Git — это система контроля версий</p>
-            <p>Оценка вопроса: <span class="rating">+10</span> баллов</p>
+            <div class="questions">
+                <article class="question" id="css">
+                    <h3>Что такое CSS Grid?</h3>
+                    <span class="rating">+15</span>
+                    <p>Как построить адаптивную сетку для карточек?</p>
+                    <div class="author">
+                        <img class="avatar" src="images/avatar.jpg" alt="" width="48" height="48">
+                        <span>Алексей</span>
+                    </div>
+                    <span class="category">CSS</span>
+                </article>
+
+                <article class="question" id="git">
+                    <h3>Как работает Git?</h3>
+                    <span class="rating">+8</span>
+                    <p>Для чего нужны коммиты и ветки?</p>
+                    <div class="author">
+                        <img class="avatar" src="images/avatar.jpg" alt="" width="48" height="48">
+                        <span>Дмитрий</span>
+                    </div>
+                    <span class="category">Git</span>
+                </article>
+
+                <article class="question" id="javascript">
+                    <h3>Что такое JavaScript?</h3>
+                    <span class="rating">+12</span>
+                    <p>Как добавить интерактивность на сайт?</p>
+                    <div class="author">
+                        <img class="avatar" src="images/avatar.jpg" alt="" width="48" height="48">
+                        <span>Роман</span>
+                    </div>
+                    <span class="category">JavaScript</span>
+                </article>
+
+                <article class="question" id="html">
+                    <h3>Что такое семантика HTML?</h3>
+                    <span class="rating">+21</span>
+                    <p>Зачем использовать семантические теги?</p>
+                    <div class="author">
+                        <img class="avatar" src="images/avatar.jpg" alt="" width="48" height="48">
+                        <span>Анна</span>
+                    </div>
+                    <span class="category">HTML</span>
+                </article>
+            </div>
         </section>
     </main>
-    <footer>
-        <p>© 2026 AskHub</p>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 AskHub — Все права защищены</p>
+        <p><a href="mailto:info@example.com">Почта</a> · <a href="tel:+70000000000">Телефон</a></p>
     </footer>
 </body>
 </html>

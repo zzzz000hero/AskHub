@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-    <rect width="64" height="64" rx="14" fill="#2563eb"/>
-    <path d="M12 12 H52 V42 H32 L20 52 V42 H12 Z"
-          fill="white"/>
-    <text x="32" y="36" text-anchor="middle"
-          font-size="26" font-family="Arial"
-          font-weight="bold" fill="#2563eb">?</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#397cda"/><path d="M10 12h28v19H25l-8 7v-7h-7z" fill="white"/><path d="M22 18a5 5 0 1 1 5 5v2h-4v-4h2a2 2 0 1 0-3-3" fill="#397cda"/><circle cx="25" cy="28" r="1.5" fill="#397cda"/></svg>
